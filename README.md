@@ -10,9 +10,7 @@
 
 ## About
 
-I build backend systems with the safeguards production needs: secure authentication, caching and idempotency, CI, and LLM tooling that verifies model output instead of trusting it.
-
-My focus is **backend architecture, API security, and retrieval-augmented generation (RAG)**.
+I build backend systems with the safeguards production needs: secure authentication, caching and idempotency, CI, and LLM tooling
 
 ---
 
