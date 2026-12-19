@@ -100,10 +100,10 @@ TypeScript backend for answering questions over documents, built on a ports-and-
 ---
 
 ## GitHub Stats
-
 <p align="center">
-  <img src="https://github.com/victor-udd/victor-udd/blob/main/github-metrics.svg" alt="GitHub metrics" />
+  <img src="https://raw.githubusercontent.com/victor-udd/victor-udd/main/github-metrics.svg" alt="GitHub metrics" />
 </p>
+
 ---
 
 ## Let's Connect
