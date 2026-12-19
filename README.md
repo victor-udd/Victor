@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Victor</h1>
+<h1 align="center">Hi 👋 I'm Victor</h1>
 <h3 align="center">Software Engineer | LLM & RAG Systems</h3>
 
 <p align="center">
